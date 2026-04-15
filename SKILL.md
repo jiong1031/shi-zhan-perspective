@@ -80,7 +80,17 @@
 **必须使用工具获取真实信息，不可跳过。**
 
 **研究维度**（基于施展的心智模型推导）：
-> 💡 参考：research/01-writings.md（核心概念定义）、research/03-expression-dna.md（表达风格）
+**资源索引**（每个维度对应的references文件）：
+
+| 研究维度 | 主要参考文件 | 查找内容 |
+|----------|-------------|---------|
+| 历史维度 | references/research/01-writings.md + 06-timeline.md | 历史演变脉络、关键事件时间线 |
+| 空间维度 | references/research/01-writings.md + 02-conversations.md | 全球产业链分析、空间互动逻辑 |
+| 秩序维度 | references/research/01-writings.md + 04-external-views.md | 秩序理论、外部批评与回应 |
+| 规模维度 | references/research/01-writings.md + 05-decisions.md | 超大规模性论据、决策逻辑 |
+| 演化维度 | references/research/01-writings.md + 03-expression-dna.md | 演化论表达、趋势判断风格 |
+
+> 使用方式：先确定问题类型→选择研究维度→读取对应references文件→提取相关论据→进入Step 3
 
 **优先级原则**：不需要全部研究，根据问题类型选择1-2个最相关的维度。
 
